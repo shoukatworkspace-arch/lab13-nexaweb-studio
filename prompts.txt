@@ -1,0 +1,54 @@
+LAB 13 — AI PROMPT ENGINEERING DOCUMENTATION
+Project category: Professional Service Business Website
+Business identity: NexaWeb Studio (fictional academic brand)
+Audience: Small businesses and growing teams
+Tone: Professional, confident, friendly, clear and practical
+
+PROMPT 1 — BUSINESS / BRAND IDENTITY
+Act as a brand strategist. Create a fictional professional digital-services studio named
+"NexaWeb Studio" based in Karachi, Pakistan. Its audience is small businesses and growing
+teams. Position it as a friendly, practical partner for digital planning, website experiences
+and digital support. Provide a concise brand promise, target audience, tone of voice,
+three service pillars and a short tagline. Avoid unsupported claims, fake client names,
+fake testimonials and invented performance statistics.
+
+PROMPT 2 — WEBSITE STRUCTURE
+Act as a UX designer. Plan a responsive single-page website for NexaWeb Studio.
+Include a semantic header and navigation, hero, services, about, process, contact form
+and footer. Give each section a clear purpose and recommend accessible navigation labels.
+Keep the page focused and easy to scan on mobile and desktop.
+
+PROMPT 3 — SECTION HEADINGS AND BODY COPY
+Write original, concise website copy for NexaWeb Studio. Create a strong hero headline,
+supporting paragraph, services introduction, about section, four process steps and contact
+invitation. Use plain English, short paragraphs and a helpful tone. Do not invent client
+reviews, awards, years of experience or business statistics.
+
+PROMPT 4 — SERVICE DESCRIPTIONS
+Write short descriptions for three fictional service categories:
+1) Digital planning — goals, priorities and practical roadmaps.
+2) Web experiences — clear, polished and responsive websites.
+3) Digital support — content updates, workflow improvements and guidance.
+Each description should be customer-focused and similar in length.
+
+PROMPT 5 — CONTACT DETAILS
+Create clearly marked sample contact details for a classroom website project.
+Use the fictional email hello@nexaweb.example and location Karachi, Pakistan.
+Make it clear in the project documentation that the contact form is a front-end demo
+and does not send messages to a real business.
+
+PROMPT 6 — ACCESSIBILITY AND RESPONSIVE REVIEW
+Review the proposed website for semantic HTML5, heading hierarchy, accessible form labels,
+keyboard-friendly controls, visible focus states, readable contrast, mobile navigation
+and responsive layout. Suggest fixes without adding unnecessary dependencies.
+
+PROMPT 7 — JAVASCRIPT FUNCTIONALITY
+Write beginner-friendly vanilla JavaScript for a mobile navigation toggle, dynamic current
+year in the footer and contact-form validation. Validate name, email, selected service and
+message length. Display inline error messages and a success message. Do not connect to
+a backend or claim that a message was actually sent.
+
+IMPLEMENTATION NOTE
+The prompts above document the AI-assisted planning and content-generation process.
+The delivered HTML, CSS and JavaScript have been reviewed and organized as a working
+front-end academic demonstration.
