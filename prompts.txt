@@ -1,0 +1,17 @@
+MOONLIGHT BAKES: AI PROMPTS AND RESULTS
+
+1. Brand identity
+Prompt: Act as a bakery brand strategist. For Moonlight Bakes, a small bakery serving families, dessert lovers and party planners, write a tagline (max 8 words) and pick a cozy color palette.
+Result: "Baked by moonlight, shared with love." Night blue #1F2147, butter yellow #FFD469, raspberry #B8336A, cream #FFFAF0.
+
+2. Headings and body content
+Prompt: Act as a website copywriter. Write section headings and one short, cozy sentence for the hero and About sections of Moonlight Bakes.
+Result: "Our little bakery", "Fresh from our oven", "Order or ask us", plus the hero and About sentences in index.html.
+
+3. Product descriptions
+Prompt: Write names and one-line descriptions (max 12 words) for two cupcakes, one pastry and a custom cake. Add sample prices in Pakistani rupees.
+Result: Vanilla cloud cupcake, Midnight chocolate cupcake, Butter croissant, Custom celebration cake (see Menu section).
+
+4. Contact information
+Prompt: Create clearly fictional contact details and opening hours for a student website. Use an .example email address.
+Result: 12 Crescent Lane (sample), hello@moonlightbakes.example, Tuesday to Sunday, 10 am to 8 pm.

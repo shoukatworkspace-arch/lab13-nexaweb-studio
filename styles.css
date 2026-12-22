@@ -1,0 +1,23 @@
+/* External CSS: main styling */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "Trebuchet MS", sans-serif; line-height: 1.6; background: #fffaf0; color: #1f2147; }
+h1, h2, h3, .brand { font-family: Georgia, serif; line-height: 1.2; }
+h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 16px 6%; background: #1f2147; color: #ffd469; }
+nav a { color: #fff; margin-left: 16px; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+section { padding: 48px 6%; }
+.hero { background: #1f2147; color: #fff; }
+.button { display: inline-block; background: #ffd469; color: #1f2147; border: 2px solid #1f2147; border-radius: 30px; padding: 10px 24px; font: inherit; font-weight: bold; text-decoration: none; cursor: pointer; }
+.filters button { font: inherit; margin: 0 6px 8px 0; padding: 6px 16px; border: 2px solid #1f2147; border-radius: 20px; background: transparent; color: inherit; cursor: pointer; }
+.filters button[aria-pressed="true"] { background: #b8336a; border-color: #b8336a; color: #fff; }
+.products { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+article { border: 2px solid #1f2147; border-top: 8px solid #b8336a; border-radius: 12px; padding: 0 20px 20px; background: #fff; }
+article[hidden] { display: none; }
+form { max-width: 480px; }
+label { display: block; margin-top: 12px; font-weight: bold; }
+input, textarea { width: 100%; padding: 10px; margin-bottom: 4px; border: 1px solid #1f2147; border-radius: 6px; font: inherit; }
+.invalid { border: 2px solid #b00020; }
+address { margin-top: 24px; font-style: normal; }
+footer { text-align: center; padding: 20px; background: #1f2147; color: #fff; }
